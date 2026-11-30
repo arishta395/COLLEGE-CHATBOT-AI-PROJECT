@@ -1,7 +1,7 @@
 # College Info Chatbot (CLI)
 
 **Title:** Build a bot which provides all the information related to you in the college.  
-**Subtitle:** A chatbot that provides college related information.
+**Subtitle:** A command-line assistant that answers college-related queries using rule-based NLU and fuzzy matching.
 
 Team Members:
 - Arishta Jaiswal
@@ -13,13 +13,12 @@ Team Members:
 Department: Computer Science & Engineering.
 
 ## What this is
-A small Python-based chatbot (command-line) that answers college-related queries like student profile, timetable, notices, and FAQs.
-It uses simple rule-based NLU and fuzzy matching for retrieval (no external libraries required).
+A lightweight Python command-line chatbot that answers college-related queries—such as student profiles, class timetables, campus notices, and academic FAQs—using rule-based Natural Language Understanding (NLU) and fuzzy matching for retrieval with zero external dependencies.
 
 ## How to run
-1. Open the folder in VS Code.
+1. Clone or open the project folder in VS Code.
 2. Run `python main.py` (Python 3.8+ recommended).
 
 ## Notes
-- This project is intentionally dependency-free (standard library only).
-- All data is stored in `data_module.py` as dictionaries (easy to expand).
+- Built purely with the Python standard library (no external packages required).
+- All college records, schedules, notices, and FAQs are stored in `data_module.py` as dictionaries for easy expansion.
